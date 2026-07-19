@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  --color-outline: #827471;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary-fixed-variant: #881f00;
+  --color-tertiary-fixed: #ffdbd1;
+  --color-error-container: #ffdad6;
+  --color-error: #ba1a1a;
+  --color-surface-container-low: #faf4dd;
+  --color-on-tertiary-container: #ff7f5c;
+  --color-on-secondary: #ffffff;
+  --color-surface-container-highest: #e9e2cc;
+  --color-surface-variant: #e9e2cc;
+  --color-on-tertiary-fixed: #3b0800;
+  --color-on-error: #ffffff;
+  --color-on-secondary-fixed: #271812;
+  --color-tertiary: #4c0d00;
+  --color-on-primary-fixed: #2b1611;
+  --color-tertiary-fixed-dim: #ffb5a1;
+  --color-primary-fixed: #ffdad2;
+  --color-primary: #361f1a;
+  --color-on-primary-fixed-variant: #5c403a;
+  --color-surface-bright: #fff9ea;
+  --color-surface-container: #f5eed7;
+  --color-on-background: #1e1c0e;
+  --color-inverse-primary: #e5beb5;
+  --color-inverse-on-surface: #f8f1da;
+  --color-secondary-fixed: #fadcd2;
+  --color-primary-fixed-dim: #e5beb5;
+  --color-inverse-surface: #333121;
+  --color-secondary-fixed-dim: #ddc1b7;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #c19c94;
+  --color-primary-container: #4e342e;
+  --color-surface: #fff9ea;
+  --color-on-secondary-fixed-variant: #56423b;
+  --color-on-surface: #1e1c0e;
+  --color-secondary-container: #fadcd2;
+  --color-on-surface-variant: #504442;
+  --color-on-secondary-container: #766057;
+  --color-surface-tint: #755750;
+  --color-surface-container-high: #efe8d2;
+  --color-background: #fff9ea;
+  --color-tertiary-container: #721900;
+  --color-surface-dim: #e0dac4;
+  --color-on-tertiary: #ffffff;
+  --color-outline-variant: #d4c3bf;
+  --color-on-error-container: #93000a;
+  --color-secondary: #6f5a52;
+
+  --font-display: "Libre Caslon Text", Georgia, serif;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+body {
+  background-color: #fff9ea;
+  color: #1e1c0e;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.batik-pattern {
+  background-color: #fff9ea;
+  background-image: url("https://www.transparenttextures.com/patterns/batik.png");
+  opacity: 0.05;
+}
+
+.gebyok-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 40px 0;
+}
+
+.gebyok-divider::before, .gebyok-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #827471;
+  opacity: 0.3;
+}
+
+.gebyok-divider .diamond {
+  width: 12px;
+  height: 12px;
+  background: #721900;
+  transform: rotate(45deg);
+  margin: 0 16px;
+}
+
+.card-frame {
+  border: 1px solid #361f1a;
+  position: relative;
+  padding: 2px;
+}
+
+.card-frame::after {
+  content: "";
+  position: absolute;
+  top: 4px; left: 4px; right: 4px; bottom: 4px;
+  border: 0.5px solid #361f1a;
+  pointer-events: none;
+}
+
+.primary-btn-inlay {
+  box-shadow: inset 0 0 0 1px #ff7f5c;
+}
+
+.active-nav-taper {
+  position: relative;
+}
+
+.active-nav-taper::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #721900, transparent);
+}
+
+.diamond-ornament {
+  width: 8px;
+  height: 8px;
+  background-color: #755750;
+  transform: rotate(45deg);
+}
+
+.recessed-field {
+  background-color: rgba(233, 226, 204, 0.5);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid #d4c3bf;
+}
+
+.heritage-card {
+  border: 1px solid #4e342e;
+  position: relative;
+  padding: 2px;
+}
+
+.heritage-card-inner {
+  border: 0.5px solid #4e342e;
+  height: 100%;
+  background: #fff9ea;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}

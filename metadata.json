@@ -1,0 +1,6 @@
+{
+  "name": "Kasih Ibu",
+  "description": "Rumah Makan Kasih Ibu - Cita Rasa Otentik Jawa. Traditional Javanese culinary landing page, QRIS payment gateway, and heritage management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
